@@ -1,18 +1,16 @@
 # Geometry Crash
 
-A side-scrolling platformer game built with C++ and Allegro 5, inspired by Geometry Dash. Navigate a geometric character through obstacle-filled levels by jumping over spikes and using power-ups to reach the goal.
-
-**Course Project:** I2P(II) 2025 Mini Project 2
+A side-scrolling platformer game built with C++ and Allegro 5, inspired by Geometry Dash. Navigate a geometric character through obstacle-filled levels by jumping over spikes and whatnot to reach the end. Single level only.
 
 **Contributors:**
-- 葉子毅 (112062314) — Tiles, UI, collision detection, hitboxes, navigation, game logic
-- 盧昱辰 ethanlu941028 (113062327) — Scenes, player jump physics, map editor
+- [葉子毅](https://github.com/edwardisgoo) — Tiles, UI, collision detection, hitboxes, navigation, game logic
+- [盧昱辰](https://github.com/ethanlu941028) — Scenes, player jump physics, map editor (meaning that he built the map, not that there is a map editor in game)
 
 ---
 
 ## Gameplay
 
-The player controls a rotating square that automatically moves forward. The objective is to reach the end of the level without hitting any spikes.
+The player controls a square that automatically moves forward. The objective is to reach the end of the level without hitting any spikes.
 
 ### Controls
 
@@ -31,12 +29,6 @@ The player controls a rotating square that automatically moves forward. The obje
 | Jump Orb | Launches the player upward with a boost |
 | Speed Up | Increases scroll speed |
 | Speed Down | Decreases scroll speed |
-
----
-
-## Screenshots
-
-> *(Add screenshots of the title screen, gameplay, and win screen here)*
 
 ---
 
@@ -116,10 +108,6 @@ Geometry_Crash/
 | Build System | CMake + Ninja |
 | Window Resolution | 1600 × 832 px |
 | Target FPS | 60 |
-| Tile Size | 64 × 64 px |
-| Level Dimensions | 509 cols × 15 rows |
-| Gravity | 2300 px/s² |
-| Jump Speed | 806 px/s (upward) |
 
 ---
 
